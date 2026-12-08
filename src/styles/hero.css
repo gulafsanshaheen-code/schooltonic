@@ -255,6 +255,9 @@
 }
 .hero-stats__num {
   display: block;
+  /* Keep each figure on one line: "9.59 crore" must not wrap. */
+  white-space: nowrap;
+  font-size: clamp(2rem, 1.2rem + 2.2vw, 3.25rem);
 }
 
 /* Reduced motion: both panels shown one after the other, nothing pinned. -- */
