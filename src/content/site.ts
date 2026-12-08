@@ -34,7 +34,7 @@ export const announcement = {
 };
 
 export const headerActions = {
-  demo: { label: 'Book a pilot', href: to('demo') },
+  demo: { label: 'Book A Demo', href: to('demo') },
   signIn: { label: 'Sign in', href: to('sign-in') },
 };
 
@@ -226,7 +226,7 @@ export const footer = {
       title: 'About',
       links: [
         { label: 'Company', href: to('about') },
-        { label: 'Book a Pilot', href: to('sales') },
+        { label: 'Book A Demo', href: to('sales') },
         { label: 'Case Studies', href: to('stories') },
         { label: 'Partners', href: to('partners') },
         { label: 'Pilot Schools', href: to('ambassadors') },
