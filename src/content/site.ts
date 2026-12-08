@@ -250,5 +250,4 @@ export const footer = {
     { label: 'Terms', href: to('terms') },
     { label: 'Accessibility', href: to('accessibility') },
   ],
-  disclaimer: 'Front-end UI study with placeholder brand and content. Not affiliated with ParentSquare, Inc.',
 };

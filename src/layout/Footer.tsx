@@ -67,7 +67,6 @@ export function Footer() {
             </ul>
             <p className="site-footer__copyright">
               © {year} {brand.company} All rights reserved.
-              <span className="site-footer__disclaimer">{footer.disclaimer}</span>
             </p>
             <ul className="site-footer__social">
               {socials.map((social) => (

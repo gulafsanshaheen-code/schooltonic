@@ -845,12 +845,6 @@
 .site-footer__copyright {
   text-align: center;
 }
-.site-footer__disclaimer {
-  display: block;
-  margin-top: 4px;
-  font-size: 0.75rem;
-  opacity: 0.8;
-}
 .site-footer__social {
   display: flex;
   gap: 10px;
