@@ -2,7 +2,7 @@ import { districtSeals } from '../components/DistrictSeals';
 import { Marquee } from '../components/Marquee';
 import { trust } from '../content/home';
 
-/** Dark band with an endless strip of (fictional) district seals. */
+/** Dark band with an endless strip of illustrative school seals. */
 export function Partners() {
   return (
     <section className="partners" aria-labelledby="partners-title">
@@ -13,7 +13,7 @@ export function Partners() {
           </h2>
         </div>
       </div>
-      <Marquee gap="var(--partners-gap)" speed={100} label="School districts using the platform">
+      <Marquee gap="var(--partners-gap)" speed={100} label="Illustrative schools using School Tonic">
         {districtSeals.map((Seal, i) => (
           // A fixed list, so the position is a stable key.
           <li key={i} className="partners__logo">
