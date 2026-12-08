@@ -4,6 +4,7 @@ import { createRoot } from 'react-dom/client';
 // heading face, Inter for its body text.
 import '@fontsource-variable/sora/index.css';
 import '@fontsource-variable/inter/index.css';
+import '@fontsource/caveat/500.css';
 import './styles/index.css';
 import { App } from './App';
 

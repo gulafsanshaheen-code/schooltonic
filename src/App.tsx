@@ -3,6 +3,7 @@ import { Footer } from './layout/Footer';
 import { Header } from './layout/Header';
 import { Cta } from './sections/Cta';
 import { Hero } from './sections/Hero';
+import { ModuleGrid } from './sections/ModuleGrid';
 import { Partners } from './sections/Partners';
 import { PlatformFeatures } from './sections/PlatformFeatures';
 import { Resources } from './sections/Resources';
@@ -21,6 +22,7 @@ export function App() {
       <Header />
       <main id="main">
         <Hero />
+        <ModuleGrid />
         <ReachFeature />
         <OutcomesFeature />
         <Partners />

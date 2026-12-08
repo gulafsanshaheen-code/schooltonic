@@ -5,6 +5,7 @@
 @import './header.css' layer(components);
 @import './hero.css' layer(components);
 @import './sections.css' layer(components);
+@import './modules.css' layer(components);
 
 /* ==========================================================================
    Design tokens
