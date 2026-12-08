@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Screenshots and captured files of the original site, kept for comparison only.
+# They are not ours to publish.
+reference/
+
+# Local tool settings: Claude's launch.json has this PC's paths; .vercel holds
+# the local Vercel project link; the Vercel CLI writes a short-lived token
+# to .env.local.
+.claude/
+.vercel/
+.env*
+
+# Logs and editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

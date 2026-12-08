@@ -1,0 +1,234 @@
+@import 'tailwindcss';
+/* Order matters: shared building blocks first, then the parts of the page,
+   so a section rule beats a shared one of equal specificity. */
+@import './components.css' layer(components);
+@import './header.css' layer(components);
+@import './hero.css' layer(components);
+@import './sections.css' layer(components);
+
+/* ==========================================================================
+   Design tokens
+   The colour scales, spacing and type scale mirror the reference site's
+   design system. Only this palette is available to utilities (the default
+   Tailwind colours are reset) so every class stays on-brand.
+   ========================================================================== */
+/* `static` keeps every token available as a CSS variable, including those
+   only referenced from inline styles and component CSS. */
+@theme static {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+
+  --color-green-01: #e5fae0;
+  --color-green-02: #ccf5c1;
+  --color-green-03: #b3f0a2;
+  --color-green-04: #9aeb83;
+  --color-green-05: #81e664;
+  --color-green-06: #68e246;
+  --color-green-07: #56bc3a;
+  --color-green-08: #45962e;
+  --color-green-09: #347123;
+  --color-green-10: #224b17;
+  --color-green-11: #11250b;
+
+  --color-pink-01: #fee3fa;
+  --color-pink-02: #fec7f6;
+  --color-pink-03: #fdabf2;
+  --color-pink-04: #fd8fed;
+  --color-pink-05: #fc73e9;
+  --color-pink-06: #fc57e5;
+  --color-pink-07: #d248be;
+  --color-pink-08: #a83a98;
+  --color-pink-09: #7e2b72;
+  --color-pink-10: #541d4c;
+  --color-pink-11: #2a0e26;
+
+  --color-blue-01: #d7efff;
+  --color-blue-02: #afe0ff;
+  --color-blue-03: #87d1ff;
+  --color-blue-04: #5fc1ff;
+  --color-blue-05: #37b2ff;
+  --color-blue-06: #10a3ff;
+  --color-blue-07: #0d87d4;
+  --color-blue-08: #0a6caa;
+  --color-blue-09: #08517f;
+  --color-blue-10: #053655;
+  --color-blue-11: #021b2a;
+
+  --color-orange-01: #fff3db;
+  --color-orange-02: #ffe7b8;
+  --color-orange-03: #ffdb94;
+  --color-orange-04: #ffcf71;
+  --color-orange-05: #ffc34d;
+  --color-orange-06: #ffb82a;
+  --color-orange-07: #d49923;
+  --color-orange-08: #aa7a1c;
+  --color-orange-09: #7f5c15;
+  --color-orange-10: #553d0e;
+  --color-orange-11: #2a1e07;
+
+  --color-purple-01: #f3e7ff;
+  --color-purple-02: #e8d0ff;
+  --color-purple-03: #ddb8ff;
+  --color-purple-04: #d2a1ff;
+  --color-purple-05: #c789ff;
+  --color-purple-06: #be77ff;
+  --color-purple-07: #9c5fd4;
+  --color-purple-08: #7d4caa;
+  --color-purple-09: #5e397f;
+  --color-purple-10: #3e2655;
+  --color-purple-11: #1f132a;
+
+  /* Aliases: light = 01, base = 06, dark = 10 */
+  --color-green: #68e246;
+  --color-green-light: #e5fae0;
+  --color-green-dark: #224b17;
+  --color-pink: #fc57e5;
+  --color-pink-light: #fee3fa;
+  --color-pink-dark: #541d4c;
+  --color-blue: #10a3ff;
+  --color-blue-light: #d7efff;
+  --color-blue-dark: #053655;
+  --color-orange: #ffb82a;
+  --color-orange-light: #fff3db;
+  --color-orange-dark: #553d0e;
+  --color-purple: #be77ff;
+  --color-purple-light: #f3e7ff;
+  --color-purple-dark: #3e2655;
+
+  --font-heading: 'Sora Variable', 'Sora', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Desktop-first breakpoints: `max-lg:` means "960px and narrower", etc. */
+  --breakpoint-*: initial;
+  --breakpoint-xs: 461px;
+  --breakpoint-sm: 561px;
+  --breakpoint-ph: 661px;
+  --breakpoint-md: 761px;
+  --breakpoint-tb: 861px;
+  --breakpoint-lg: 961px;
+  --breakpoint-xl: 1061px;
+  --breakpoint-2xl: 1161px;
+
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+:root {
+  --site-gutter: 24px;
+  --content-max-width: 1222px;
+  --header-height: 73px;
+  --banner-height: 0px;
+  --space-block: 140px;
+  --space-inner: 100px;
+  /* One squircle, reused as a CSS mask for every dot and badge on the page. */
+  --squircle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M0 11C0 1.6 1.6 0 11 0s11 1.6 11 11-1.6 11-11 11S0 20.4 0 11Z'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 960px) {
+  :root {
+    --header-height: 66px;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --space-block: 64px;
+    --space-inner: 42px;
+  }
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    padding-top: var(--banner-height);
+    background: var(--color-white);
+    color: var(--color-black);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (max-width: 760px) {
+    body {
+      font-size: 0.875rem;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+  }
+
+  button,
+  [role='button'] {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background-color: var(--color-blue-07);
+    color: var(--color-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  body.menu-open {
+    @media (max-width: 960px) {
+      overflow: hidden;
+      height: 100dvh;
+    }
+  }
+}
+
+/* ==========================================================================
+   Keyframes
+   ========================================================================== */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(calc(var(--set-width, 0px) * -1), 0, 0);
+  }
+}
+
+@keyframes slow-zoom {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

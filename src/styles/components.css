@@ -1,0 +1,394 @@
+/* Shared building blocks: page wrapper, colour tones, type scale, eyebrows,
+   buttons, intros, tags and links.
+
+   index.css imports this file into the components layer before header.css,
+   hero.css and sections.css, so when a section rule and one of these have
+   equal specificity, the section rule wins. */
+
+/* Layout ---------------------------------------------------------------- */
+.wrap {
+  margin-inline: auto;
+  padding-inline: var(--site-gutter);
+  max-width: 1270px;
+}
+
+/* Colour "tones": one class sets the trio a component needs. ----------- */
+.tone-green {
+  --tone: var(--color-green);
+  --tone-light: var(--color-green-light);
+  --tone-dark: var(--color-green-dark);
+  --tone-02: var(--color-green-02);
+}
+.tone-pink {
+  --tone: var(--color-pink);
+  --tone-light: var(--color-pink-light);
+  --tone-dark: var(--color-pink-dark);
+  --tone-02: var(--color-pink-02);
+}
+.tone-blue {
+  --tone: var(--color-blue);
+  --tone-light: var(--color-blue-light);
+  --tone-dark: var(--color-blue-dark);
+  --tone-02: var(--color-blue-02);
+}
+.tone-orange {
+  --tone: var(--color-orange);
+  --tone-light: var(--color-orange-light);
+  --tone-dark: var(--color-orange-dark);
+  --tone-02: var(--color-orange-02);
+}
+.tone-purple {
+  --tone: var(--color-purple);
+  --tone-light: var(--color-purple-light);
+  --tone-dark: var(--color-purple-dark);
+  --tone-02: var(--color-purple-02);
+}
+
+/* Type scale ------------------------------------------------------------ */
+.heading-xl,
+.heading-lg,
+.heading-md,
+.heading-sm,
+.heading-xs,
+.heading-2xs {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+.heading-xl {
+  font-size: clamp(2.5rem, 1.538rem + 3.846vw, 4rem);
+  line-height: 1.1;
+}
+.heading-lg {
+  font-size: clamp(2.125rem, 1.404rem + 2.885vw, 3.25rem);
+  line-height: 1.15;
+}
+.heading-md {
+  font-size: clamp(2.125rem, 1.885rem + 0.962vw, 2.5rem);
+}
+.heading-sm {
+  font-size: clamp(1.5rem, 1.099rem + 1.603vw, 2.125rem);
+}
+.heading-xs {
+  font-size: clamp(1.25rem, 1.09rem + 0.641vw, 1.5rem);
+  letter-spacing: -0.01em;
+}
+.heading-2xs {
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+.body-lg {
+  font-size: clamp(0.875rem, 0.715rem + 0.641vw, 1.125rem);
+  line-height: 1.4;
+}
+
+/* Section intro (eyebrow + title + copy + buttons) ---------------------- */
+.intro > p,
+.intro > .copy {
+  margin-top: 16px;
+  max-width: 890px;
+}
+.intro > .copy > p + p {
+  margin-top: 16px;
+}
+.intro > .eyebrow {
+  margin-bottom: 16px;
+}
+.intro > .actions {
+  margin-top: 32px;
+}
+.intro.centered {
+  text-align: center;
+}
+.intro.centered > p,
+.intro.centered > .copy {
+  margin-inline: auto;
+}
+.intro.centered > .actions {
+  justify-content: center;
+}
+.intro > ul {
+  margin-top: 24px;
+  padding-left: 32px;
+  list-style: disc;
+}
+.intro > ul > li {
+  margin-bottom: 10px;
+}
+/* Centred intros read better left-aligned on phones. */
+@media (max-width: 680px) {
+  .intro.centered {
+    text-align: left;
+  }
+  .intro.centered > .actions {
+    justify-content: flex-start;
+  }
+}
+
+/* Keyboard users can jump straight past the header. */
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1100;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--color-green-dark);
+  color: var(--color-white);
+  font-weight: 500;
+  transform: translateY(-200%);
+  transition: transform 0.2s;
+}
+.skip-link:focus {
+  transform: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Eyebrow with a squircle dot ------------------------------------------- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 10px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.eyebrow--plain::before {
+  display: none;
+}
+.eyebrow::before {
+  content: '';
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  background: var(--tone, currentColor);
+  mask: var(--squircle) center / contain no-repeat;
+}
+
+/* Squircle dot used inside chips, list markers and active tabs ---------- */
+.dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  background: var(--tone, currentColor);
+  mask: var(--squircle) center / contain no-repeat;
+}
+
+/* Small uppercase label (resource type, CTA tag) ------------------------ */
+.label-tag {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: var(--tone, var(--color-green));
+  color: var(--tone-dark, var(--color-green-dark));
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Buttons ---------------------------------------------------------------- */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 30px;
+  border: 1px solid var(--color-green-dark);
+  border-radius: 11px;
+  background-color: var(--color-green-dark);
+  color: var(--color-green-04);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 21px;
+  letter-spacing: -0.01em;
+  text-align: center;
+  white-space: nowrap;
+  transition: all 0.25s;
+}
+.btn:hover {
+  border-color: var(--color-green);
+  background-color: var(--color-green);
+  color: var(--color-green-dark);
+}
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-green-dark);
+}
+.btn-outline:hover {
+  border-color: var(--color-green-dark);
+  background-color: var(--color-green-dark);
+  color: var(--color-green);
+}
+.btn-arrow {
+  padding-right: 60px;
+}
+.btn-arrow .btn-icon {
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  width: 22px;
+  height: 22px;
+  margin-top: -11px;
+  --sq: var(--color-green-09);
+  --sq-arrow: var(--color-green-04);
+  transition: all 0.3s ease;
+}
+.btn-arrow:hover,
+.hover-parent:hover .btn-arrow {
+  padding-right: 70px;
+  padding-left: 20px;
+  border-color: var(--color-green-dark);
+  background-color: var(--color-green-dark);
+  color: var(--color-green);
+}
+.btn-arrow:hover .btn-icon,
+.hover-parent:hover .btn-arrow .btn-icon {
+  right: 20px;
+  --sq: var(--color-green);
+  --sq-arrow: var(--color-green-dark);
+}
+.btn-white {
+  border-color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+.btn-white .btn-icon {
+  --sq: var(--color-black);
+  --sq-arrow: var(--color-white);
+}
+.btn-white:not(.btn-arrow):hover {
+  border-color: var(--color-white);
+  background-color: transparent;
+  color: var(--color-white);
+}
+.btn-white.btn-arrow:hover,
+.hover-parent:hover .btn-white.btn-arrow {
+  border-color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+.btn-white.btn-arrow:hover .btn-icon,
+.hover-parent:hover .btn-white.btn-arrow .btn-icon {
+  --sq: var(--color-white);
+  --sq-stroke: var(--color-black);
+  --sq-arrow: var(--color-black);
+}
+.btn-sm {
+  padding: 10px 16px;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 680px) {
+  .btn {
+    padding: 10px 16px;
+    font-size: 0.875rem;
+  }
+  .btn-arrow,
+  .btn-arrow:hover,
+  .hover-parent:hover .btn-arrow {
+    padding: 10px 46px 10px 16px;
+  }
+  .btn-arrow .btn-icon,
+  .btn-arrow:hover .btn-icon,
+  .hover-parent:hover .btn-arrow .btn-icon {
+    right: 16px;
+  }
+}
+
+/* Text link with a leading squircle arrow -------------------------------- */
+.link-arrow {
+  display: inline-flex;
+  gap: 7px;
+  color: var(--color-black);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 21px;
+  letter-spacing: -0.01em;
+  text-align: left;
+  text-underline-offset: 0.15em;
+  transition: all 0.25s;
+}
+.link-arrow .btn-icon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  --sq: var(--color-black);
+  --sq-arrow: var(--color-white);
+  transition: all 0.3s ease;
+}
+.link-arrow:hover,
+.hover-parent:hover .link-arrow {
+  text-decoration: underline;
+}
+.link-arrow:hover .btn-icon,
+.hover-parent:hover .link-arrow .btn-icon {
+  --sq: var(--color-white);
+  --sq-stroke: var(--color-black);
+  --sq-arrow: var(--color-black);
+}
+.link-arrow-white {
+  color: var(--color-white);
+}
+.link-arrow-white .btn-icon {
+  --sq: var(--color-white);
+  --sq-arrow: var(--color-green-dark);
+}
+.link-arrow-white:hover .btn-icon,
+.hover-parent:hover .link-arrow-white .btn-icon {
+  --sq: transparent;
+  --sq-stroke: var(--color-white);
+  --sq-arrow: var(--color-white);
+}
+@media (max-width: 680px) {
+  .link-arrow {
+    font-size: 0.875rem;
+  }
+}
+
+/* Round-square arrow buttons used by the sliders ------------------------ */
+.arrow-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 43px;
+  height: 44px;
+  --sq: var(--color-green-dark);
+  --sq-arrow: var(--color-green);
+  transition: all 0.3s ease;
+}
+.arrow-btn:hover {
+  --sq: var(--color-green);
+  --sq-arrow: var(--color-green-dark);
+}
+.arrow-btn:disabled {
+  --sq: rgb(34 75 23 / 0.6);
+  --sq-arrow: var(--color-white);
+  cursor: default;
+  pointer-events: none;
+}
+.arrow-btn-white {
+  --sq: var(--color-white);
+  --sq-arrow: var(--color-black);
+}
+.arrow-btn-white:hover {
+  --sq: var(--color-black);
+  --sq-arrow: var(--color-white);
+}
+.arrow-btn-white:disabled {
+  --sq: rgb(255 255 255 / 0.6);
+  --sq-arrow: var(--color-black);
+}
