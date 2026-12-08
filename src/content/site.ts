@@ -5,10 +5,10 @@ import { photos, type Photo } from './photos';
  * heading, link label, logo and footer line picks it up.
  */
 export const brand = {
-  name: 'Kinloop',
-  company: 'Kinloop, Inc.',
-  insightName: 'Kinloop Insight',
-  studentProduct: 'Kinloop Students',
+  name: 'School Tonic',
+  company: 'School Tonic, Inc.',
+  insightName: 'School Tonic Insight',
+  studentProduct: 'School Tonic Students',
 };
 
 export type Tone = 'green' | 'pink' | 'blue' | 'orange' | 'purple';

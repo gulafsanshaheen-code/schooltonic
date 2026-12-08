@@ -1,10 +1,10 @@
-# Kinloop: homepage UI clone
+# School Tonic: homepage UI clone
 
 This project rebuilds the homepage of parentsquare.com from scratch in React. It covers the front end only: layout, responsive behaviour, scroll animation and interactions. There is no backend. Every link points to an in-page `#anchor`, and nothing is sent anywhere.
 
 > **Not affiliated with ParentSquare, Inc.** This is a UI study. Everything below is made up for this project:
 >
-> - the brand name ("Kinloop")
+> - the brand name ("School Tonic")
 > - every line of copy
 > - the district seals, testimonials, people and figures
 >
