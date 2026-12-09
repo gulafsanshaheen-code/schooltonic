@@ -11,7 +11,7 @@ export const hero = {
   title: 'One record. Less paperwork.',
   text: 'Admit a student once, mark a full class in one routine, and show every parent how their child is doing. Made for India’s private schools.',
   primary: { label: 'Book A Demo', href: to('demo') },
-  secondary: { label: 'Compare plans', href: to('plans') },
+  secondary: { label: 'Start on Free', href: to('plans') },
   media: photos.hero,
   /** Optional muted loop for the hero. Leave empty to use the photo. */
   videoSrc: '',

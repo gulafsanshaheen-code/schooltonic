@@ -45,10 +45,14 @@ export function Footer() {
         <div className="site-footer__details">
           <div className="site-footer__row site-footer__row--top">
             <address className="not-italic">
-              {footer.address}
-              <span className="site-footer__rule" aria-hidden="true">
-                |
-              </span>
+              {footer.address && (
+                <>
+                  {footer.address}
+                  <span className="site-footer__rule" aria-hidden="true">
+                    |
+                  </span>
+                </>
+              )}
               <a href={`mailto:${footer.email}`}>{footer.email}</a>
             </address>
             <div className="site-footer__apps">

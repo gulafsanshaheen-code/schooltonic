@@ -8,7 +8,7 @@ export const modules = {
   title: 'Everything your school needs. One connected system.',
   text: '17 modules and 84 menus, from the first admission to the final mark sheet.',
   toggleLabel: 'Imagine without School Tonic',
-  viewAll: { label: 'View all modules', href: '#platform' },
+  viewAll: { label: 'View all modules', href: '#plans' },
   items: [
     { label: 'Administration', icon: 'administration', note: 'Admission forms queued at the front office', href: '#admissions' },
     { label: 'Configuration', icon: 'configuration', note: 'The school rulebook spread across files', href: '#platform' },

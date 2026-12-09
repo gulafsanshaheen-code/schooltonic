@@ -6,7 +6,7 @@ import { platform } from '../content/home';
 export function PlatformFeatures() {
   const { highlight } = platform;
   return (
-    <section id="platform" className="features" aria-labelledby="features-title">
+    <section id="plans" className="features" aria-labelledby="features-title">
       <div className="wrap">
         <div className="intro centered">
           <h2 id="features-title" className="heading-lg">

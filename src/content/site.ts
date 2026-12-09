@@ -242,7 +242,7 @@ export const footer = {
       ],
     },
   ] satisfies FooterColumn[],
-  address: 'India office address to be confirmed',
+  address: '',
   email: 'hello@example.com',
   legal: [
     { label: 'AI Notice', href: to('ai-notice') },

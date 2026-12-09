@@ -1,16 +1,18 @@
 import { AnnouncementBar } from './layout/AnnouncementBar';
 import { Footer } from './layout/Footer';
 import { Header } from './layout/Header';
-import { Cta } from './sections/Cta';
+import { BeforeAfter } from './sections/BeforeAfter';
+import { DemoContact } from './sections/DemoContact';
+import { Faq } from './sections/Faq';
 import { Hero } from './sections/Hero';
 import { ModuleGrid } from './sections/ModuleGrid';
-import { Partners } from './sections/Partners';
+import { PilotStart } from './sections/PilotStart';
 import { PlatformFeatures } from './sections/PlatformFeatures';
 import { Resources } from './sections/Resources';
 import { RoleTabs } from './sections/RoleTabs';
 import { OutcomesFeature, ReachFeature } from './sections/SplitFeature';
-import { Testimonials } from './sections/Testimonials';
 import { UseCases } from './sections/UseCases';
+import { StickyBar } from './components/StickyBar';
 
 export function App() {
   return (
@@ -22,18 +24,20 @@ export function App() {
       <Header />
       <main id="main">
         <Hero />
+        <BeforeAfter />
         <ModuleGrid />
         <ReachFeature />
         <OutcomesFeature />
-        <Partners />
-        <Testimonials />
+        <PilotStart />
         <RoleTabs />
         <UseCases />
         <PlatformFeatures />
-        <Cta />
+        <Faq />
+        <DemoContact />
         <Resources />
       </main>
       <Footer />
+      <StickyBar />
     </>
   );
 }

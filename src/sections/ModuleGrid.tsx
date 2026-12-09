@@ -8,7 +8,7 @@ export function ModuleGrid() {
   const [without, setWithout] = useState(false);
 
   return (
-    <section className={`modules${without ? ' is-without' : ''}`} aria-labelledby="modules-title">
+    <section id="modules" className={`modules${without ? ' is-without' : ''}`} aria-labelledby="modules-title">
       <div className="wrap">
         <div className="intro centered">
           <p className="eyebrow">Modules</p>
