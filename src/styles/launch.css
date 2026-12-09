@@ -265,3 +265,121 @@
     border-color: var(--color-green-dark) !important;
   }
 }
+
+/* Plans: cards and menu table ------------------------------------------- */
+.plans {
+  padding: var(--space-inner) 0;
+}
+.plans__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 28px;
+  border-radius: 18px;
+  border-top: 6px solid var(--plan);
+  background: var(--color-white);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.07);
+}
+.plan-card--free { --plan: var(--color-green); }
+.plan-card--basic { --plan: var(--color-orange-07); }
+.plan-card--advanced { --plan: var(--color-purple-07); }
+.plan-card__name {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  color: var(--plan);
+}
+.plan-card__tagline,
+.plan-card__who,
+.plan-card__includes,
+.plan-card__count {
+  margin: 0;
+  font-family: var(--font-body);
+}
+.plan-card__tagline {
+  font-weight: 600;
+}
+.plan-card__count {
+  font-size: 0.9375rem;
+}
+.plan-card__who span {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-purple-dark);
+}
+.plan-card .btn {
+  margin-top: auto;
+  justify-self: start;
+}
+.plans-table-wrap {
+  margin-top: 48px;
+  overflow-x: auto;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.07);
+}
+.plans-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  background: var(--color-white);
+}
+.plans-table caption {
+  padding: 16px 20px;
+  text-align: left;
+  font-weight: 600;
+}
+.plans-table th,
+.plans-table td {
+  padding: 12px 20px;
+  border-top: 1px solid var(--color-purple-light);
+  text-align: left;
+  white-space: nowrap;
+}
+.plans-table thead th {
+  border-top: 0;
+  font-family: var(--font-heading);
+}
+.plans-table tbody th {
+  font-weight: 600;
+}
+.plans-table td {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.plans-table__plan--free { color: var(--color-green-dark); }
+.plans-table__plan--basic { color: var(--color-orange-dark); }
+.plans-table__plan--advanced { color: var(--color-purple-dark); }
+.plans-table__of {
+  color: var(--color-purple-dark);
+  opacity: 0.6;
+  font-size: 0.875em;
+}
+.plans-table__none {
+  color: var(--color-purple-dark);
+  opacity: 0.35;
+}
+.plans-table tfoot th,
+.plans-table tfoot td {
+  background: var(--color-purple-light);
+  font-weight: 700;
+}
+.plans-table tfoot td {
+  text-align: center;
+}
+@media (max-width: 860px) {
+  .plans__cards {
+    grid-template-columns: 1fr;
+  }
+}
