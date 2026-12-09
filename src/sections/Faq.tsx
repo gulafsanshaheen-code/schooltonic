@@ -3,8 +3,8 @@ import { faq } from '../content/launch';
 /** The plan questions a school asks first, as native disclosure widgets. */
 export function Faq() {
   return (
-    <div className="faq" aria-labelledby="faq-title">
-      <div>
+    <section id="faq" className="faq" aria-labelledby="faq-title">
+      <div className="wrap">
         <h2 id="faq-title" className="heading-md">
           {faq.title}
         </h2>
@@ -17,6 +17,6 @@ export function Faq() {
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }
