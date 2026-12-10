@@ -595,3 +595,26 @@
 .footer-min__social {
   justify-content: flex-end;
 }
+
+/* Footer top row: contact details and Book A Demo, no app badges */
+.site-footer__row--top {
+  padding-block: 40px 32px;
+  align-items: center;
+}
+.site-footer__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 1.125rem;
+}
+.site-footer__contact a {
+  color: inherit;
+  text-decoration: none;
+}
+.site-footer__contact a:hover,
+.site-footer__contact a:focus-visible {
+  text-decoration: underline;
+}
+.site-footer__cta {
+  white-space: nowrap;
+}
