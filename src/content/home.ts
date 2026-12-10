@@ -166,14 +166,14 @@ export type RoleTab = {
 
 export const roles = {
   eyebrow: 'People',
-  title: 'Built for the people who run the school day',
-  text: 'Every role gets the records it needs, and nothing more. Set it up once, and the whole school works from one set of facts.',
+  title: 'Built for everyone in the school',
+  text: 'The school, its teachers, parents and students each see the records they need, and nothing more. Set it up once, and everyone works from one set of facts.',
   tabs: [
     {
-      label: 'Registrar',
+      label: 'School',
       photo: photos.tabLeaders,
-      title: 'Admit once. Find every record fast.',
-      text: 'Admit a student, catch near-duplicate identities before you enrol, and keep one student number through school.',
+      title: 'The office runs from one record',
+      text: 'Admit a student once, post every fee to one receipt, and let the principal approve results before release.',
       link: { label: 'See admissions', href: to('admissions') },
     },
     {
@@ -184,25 +184,18 @@ export const roles = {
       link: { label: 'See attendance', href: to('attendance') },
     },
     {
-      label: 'Accounts',
-      photo: photos.tabComms,
-      title: 'Every rupee, one receipt',
-      text: 'Post collections against a fee invoice that takes several payments. Each confirmed payment links to one receipt. Corrections keep the original.',
-      link: { label: 'See fee collection', href: to('fees') },
-    },
-    {
-      label: 'Principal',
-      photo: photos.tabTech,
-      title: 'You approve results',
-      text: 'The principal approves every result before release. Mark sheets come in three formats, and old sessions stay one search away.',
-      link: { label: 'See academics', href: to('academics') },
-    },
-    {
-      label: 'Guardians',
+      label: 'Parents',
       photo: photos.tabFamilies,
       title: 'Switch between your children, safely',
       text: 'See only the children you are authorised for. Find one child’s homework and the other’s attendance, never mixed up.',
       link: { label: 'See the family experience', href: to('families') },
+    },
+    {
+      label: 'Students',
+      photo: photos.hallway,
+      title: 'One student number through school',
+      text: 'Attendance, marks and certificates follow a student from session to session, under the same number.',
+      link: { label: 'See mark sheets', href: to('academics') },
     },
   ] satisfies RoleTab[],
 };

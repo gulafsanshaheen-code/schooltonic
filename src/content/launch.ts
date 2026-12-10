@@ -39,10 +39,10 @@ export const beforeAfter = {
 
 export const pilot = {
   title: 'Start with the school register',
-  text: 'We begin with session setup, admissions, guardian links, attendance and certificates, then add fees and results once your office and teachers agree.',
+  text: 'We begin with session setup, admissions, parent links, attendance and certificates, then add fees and results once your office and teachers agree.',
   steps: [
     { title: 'Session setup and admissions', text: 'One student number follows each child through school.' },
-    { title: 'Guardian links, attendance and certificates', text: 'Parents see only their own children.' },
+    { title: 'Parent links, attendance and certificates', text: 'Parents see only their own children.' },
     { title: 'Fees and results', text: 'Added once your office and teachers agree.' },
   ],
 };
