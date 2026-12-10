@@ -7,8 +7,7 @@ import { Faq } from './sections/Faq';
 import { Hero } from './sections/Hero';
 import { ModuleGrid } from './sections/ModuleGrid';
 import { PilotStart } from './sections/PilotStart';
-import { PlatformFeatures } from './sections/PlatformFeatures';
-import { Resources } from './sections/Resources';
+import { FreePlan } from './sections/FreePlan';
 import { RoleTabs } from './sections/RoleTabs';
 import { OutcomesFeature, ReachFeature } from './sections/SplitFeature';
 import { UseCases } from './sections/UseCases';
@@ -31,10 +30,9 @@ export function App() {
         <PilotStart />
         <RoleTabs />
         <UseCases />
-        <PlatformFeatures />
+        <FreePlan />
         <Faq />
         <DemoContact />
-        <Resources />
       </main>
       <Footer />
       <StickyBar />

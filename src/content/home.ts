@@ -34,12 +34,6 @@ export const hero = {
     { label: 'Start on Free, then add Basic or Advanced as you grow', tone: 'orange', photo: photos.hero },
     { label: 'Keep a full history for every student, admission to result', tone: 'green', photo: photos.crossing },
   ] satisfies { label: string; tone: Tone; photo: Photo }[],
-  stats: [
-    { value: '3.39 lakh', label: 'recognised private unaided schools in India' },
-    { value: '9.59 crore', label: 'pupils in those schools' },
-    { value: '67.4%', label: 'of Indian schools with an internet facility' },
-    { value: '84', label: 'menus across 17 modules' },
-  ],
 };
 
 export const reach = {

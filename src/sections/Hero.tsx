@@ -75,8 +75,7 @@ export function Hero() {
             ease: 'power2.inOut',
           },
           0,
-        )
-        .from(section.querySelectorAll('.hero-stats__item'), { y: 30, opacity: 0, stagger: 0.1, duration: 0.5 }, 0.6);
+        );
 
       // Images above can shift layout as they load; re-measure once settled.
       const refresh = () => ScrollTrigger.refresh();
@@ -144,15 +143,6 @@ export function Hero() {
                   <Img photo={item.photo} widths={[80, 160, 240]} ratio={1} sizes="80px" decorative />
                 </div>
                 <span className="chip">{item.label}</span>
-              </li>
-            ))}
-          </ul>
-
-          <ul className="hero-stats">
-            {hero.stats.map((stat) => (
-              <li key={stat.label} className="hero-stats__item">
-                <span className="hero-stats__num heading-xl">{stat.value}</span>
-                {stat.label}
               </li>
             ))}
           </ul>
