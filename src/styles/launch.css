@@ -595,3 +595,9 @@
 .footer-min__social {
   justify-content: flex-end;
 }
+
+/* Footer top row spacing: tighter, email and app badges on one line */
+.site-footer__row--top {
+  padding-block: 24px 28px;
+  align-items: center;
+}
