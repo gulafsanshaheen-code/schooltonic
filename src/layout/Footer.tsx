@@ -26,20 +26,6 @@ export function Footer() {
           <a href="#top" className="site-footer__mark" aria-label={`${brand.name} home`}>
             <LogoMark size={130} />
           </a>
-          <nav className="site-footer__columns" aria-label="Footer">
-            {footer.columns.map((column) => (
-              <div key={column.title} className="site-footer__col">
-                <h2 className="eyebrow eyebrow--plain">{column.title}</h2>
-                <ul>
-                  {column.links.map((link) => (
-                    <li key={link.label}>
-                      <a href={link.href}>{link.label}</a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </nav>
         </div>
 
         <div className="site-footer__details">

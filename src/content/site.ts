@@ -197,51 +197,6 @@ export const navPanels: NavPanel[] = [
 export type FooterColumn = { title: string; links: NavLink[] };
 
 export const footer = {
-  columns: [
-    {
-      title: 'Platform',
-      links: [
-        { label: 'Platform Overview', href: to('platform') },
-        { label: brand.insightName, href: to('insight') },
-        { label: 'Consent and Privacy', href: to('ai') },
-        { label: 'Security and Access', href: to('security') },
-        { label: 'Compare Plans', href: to('plans') },
-      ],
-    },
-    {
-      title: 'Features',
-      links: [
-        { label: 'Admissions', href: to('admissions') },
-        { label: 'Attendance', href: to('attendance') },
-        { label: 'Fee Collection', href: to('fees') },
-        { label: 'Marks and Mark Sheets', href: to('academics') },
-        { label: 'Certificates and Documents', href: to('documents') },
-        { label: brand.insightName, href: to('insight') },
-        { label: 'Payroll and Accounts', href: to('payroll') },
-        { label: 'Hostel, Library and Transport', href: to('campus') },
-        { label: 'Mobile and App SMS', href: to('phone') },
-      ],
-    },
-    {
-      title: 'About',
-      links: [
-        { label: 'Company', href: to('about') },
-        { label: 'Book A Demo', href: to('sales') },
-        { label: 'Case Studies', href: to('stories') },
-        { label: 'Partners', href: to('partners') },
-        { label: 'Pilot Schools', href: to('ambassadors') },
-        { label: 'Newsletter', href: to('newsletter') },
-      ],
-    },
-    {
-      title: 'Support',
-      links: [
-        { label: 'Help Center', href: to('help') },
-        { label: 'Trust Center', href: to('trust') },
-        { label: 'Service Status', href: to('status') },
-      ],
-    },
-  ] satisfies FooterColumn[],
   address: '',
   email: 'contact@schooltonic.com',
   legal: [
