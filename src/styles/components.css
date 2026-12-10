@@ -209,7 +209,7 @@
   border: 1px solid var(--color-green-dark);
   border-radius: 11px;
   background-color: var(--color-green-dark);
-  color: var(--color-green-04);
+  color: var(--color-green-02);
   font-family: var(--font-heading);
   font-size: 1rem;
   font-weight: 500;
@@ -220,8 +220,8 @@
   transition: all 0.25s;
 }
 .btn:hover {
-  border-color: var(--color-green);
-  background-color: var(--color-green);
+  border-color: var(--color-green-02);
+  background-color: var(--color-green-02);
   color: var(--color-green-dark);
 }
 .btn-outline {
@@ -231,7 +231,7 @@
 .btn-outline:hover {
   border-color: var(--color-green-dark);
   background-color: var(--color-green-dark);
-  color: var(--color-green);
+  color: var(--color-green-02);
 }
 .btn-arrow {
   padding-right: 60px;
@@ -251,15 +251,15 @@
 .hover-parent:hover .btn-arrow {
   padding-right: 70px;
   padding-left: 20px;
-  border-color: var(--color-green-dark);
-  background-color: var(--color-green-dark);
-  color: var(--color-green);
+  border-color: var(--color-green-02);
+  background-color: var(--color-green-02);
+  color: var(--color-green-dark);
 }
 .btn-arrow:hover .btn-icon,
 .hover-parent:hover .btn-arrow .btn-icon {
   right: 20px;
-  --sq: var(--color-green);
-  --sq-arrow: var(--color-green-dark);
+  --sq: var(--color-green-dark);
+  --sq-arrow: var(--color-green-02);
 }
 .btn-white {
   border-color: var(--color-white);
