@@ -482,3 +482,53 @@
     left: 24px;
   }
 }
+
+.demo__phone {
+  margin-top: 16px;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+.demo__phone a {
+  color: var(--color-green-dark);
+}
+
+/* Minimal footer: logo, contact details on the right ------------------- */
+.site-footer--min {
+  padding: 40px 0 24px;
+}
+.footer-min {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.footer-min__contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-style: normal;
+}
+.footer-min__contact a {
+  color: var(--color-green);
+  text-decoration: none;
+}
+.footer-min__contact a:hover,
+.footer-min__contact a:focus-visible {
+  text-decoration: underline;
+}
+.footer-min__copy {
+  margin: 32px 0 0;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  opacity: 0.7;
+}
+@media (max-width: 640px) {
+  .footer-min__contact {
+    align-items: flex-start;
+  }
+}

@@ -10,7 +10,7 @@ const to = (slug: string) => `#${slug}`;
 export const hero = {
   title: 'One record. Less paperwork.',
   text: 'Admit a student once, mark a full class in one routine, and show every parent how their child is doing. Made for India’s private schools.',
-  primary: { label: 'Book A Demo', href: '#contact' },
+  primary: { label: 'Book A Demo', href: '#demo' },
   secondary: { label: 'Start on Free', href: to('plans') },
   media: photos.hero,
   /** Optional muted loop for the hero. Leave empty to use the photo. */
@@ -43,7 +43,7 @@ export const reach = {
     'One student number follows a child through school. Each enrolment locks the session, class and dates, so every fee, mark and attendance entry lands right.',
     'Promotion opens a new enrolment and keeps the old one. The earlier session can be retrieved at any time, with its marks and mark sheets intact.',
   ],
-  primary: { label: 'Book A Demo', href: '#contact' },
+  primary: { label: 'Book A Demo', href: '#demo' },
   secondary: { label: 'See the plans', href: to('plans') },
   dashboard: {
     title: 'School at a glance',
@@ -267,7 +267,7 @@ export const platform = {
 export const cta = {
   title: 'Start with the school register',
   text: 'Book A Demo. We start with session setup, admissions, parent links, attendance and certificates, then add fees once your team agrees.',
-  button: { label: 'Book A Demo', href: '#contact' },
+  button: { label: 'Book A Demo', href: '#demo' },
   photo: photos.cta,
 };
 

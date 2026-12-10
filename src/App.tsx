@@ -2,6 +2,7 @@ import { AnnouncementBar } from './layout/AnnouncementBar';
 import { Footer } from './layout/Footer';
 import { Header } from './layout/Header';
 import { BeforeAfter } from './sections/BeforeAfter';
+import { DemoForm } from './sections/DemoForm';
 import { Faq } from './sections/Faq';
 import { Hero } from './sections/Hero';
 import { ModuleGrid } from './sections/ModuleGrid';
@@ -27,6 +28,7 @@ export function App() {
         <ReachFeature />
         <OutcomesFeature />
         <PilotStart />
+        <DemoForm />
         <RoleTabs />
         <UseCases />
         <FreePlan />

@@ -12,9 +12,9 @@ export const launchNav = [
 
 export const contact = {
   /** Where demo requests are sent, e.g. 'hello@yourdomain.in'. */
-  email: '',
+  email: 'contact@schooltonic.com',
   /** Phone number as shown, e.g. '+91 98xxx xxxxx'. */
-  phone: '',
+  phone: '8585896955',
   /** WhatsApp number with country code and no spaces, e.g. '919800000000'. */
   whatsapp: '',
 };
