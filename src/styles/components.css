@@ -375,7 +375,7 @@
   --sq-arrow: var(--color-green-dark);
 }
 .arrow-btn:disabled {
-  --sq: rgb(34 75 23 / 0.6);
+  --sq: rgb(27 37 90 / 0.6);
   --sq-arrow: var(--color-white);
   cursor: default;
   pointer-events: none;

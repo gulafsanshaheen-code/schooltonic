@@ -21,17 +21,17 @@
   --color-white: #fff;
   --color-black: #000;
 
-  --color-green-01: #e5fae0;
-  --color-green-02: #ccf5c1;
-  --color-green-03: #b3f0a2;
-  --color-green-04: #9aeb83;
-  --color-green-05: #81e664;
-  --color-green-06: #68e246;
-  --color-green-07: #56bc3a;
-  --color-green-08: #45962e;
-  --color-green-09: #347123;
-  --color-green-10: #224b17;
-  --color-green-11: #11250b;
+  --color-green-01: #edeef2;
+  --color-green-02: #d6d8e1;
+  --color-green-03: #bfc2d1;
+  --color-green-04: #a8acc0;
+  --color-green-05: #9296b0;
+  --color-green-06: #7b819f;
+  --color-green-07: #646b8f;
+  --color-green-08: #4d557e;
+  --color-green-09: #363f6e;
+  --color-green-10: #1b255a;
+  --color-green-11: #0e122d;
 
   --color-pink-01: #fee3fa;
   --color-pink-02: #fec7f6;
@@ -82,9 +82,9 @@
   --color-purple-11: #1f132a;
 
   /* Aliases: light = 01, base = 06, dark = 10 */
-  --color-green: #68e246;
+  --color-green: #1b255a;
   --color-green-light: #e5fae0;
-  --color-green-dark: #224b17;
+  --color-green-dark: #1b255a;
   --color-pink: #fc57e5;
   --color-pink-light: #fee3fa;
   --color-pink-dark: #541d4c;
