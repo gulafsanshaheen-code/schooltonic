@@ -1,7 +1,7 @@
 import { brand } from '../content/site';
 
 const ARCS = [
-  { d: 'M11.19 9.12A14 14 0 0 1 28.81 9.12', color: '#68e246' },
+  { d: 'M11.19 9.12A14 14 0 0 1 28.81 9.12', color: 'var(--color-lime)' },
   { d: 'M30.88 11.19A14 14 0 0 1 30.88 28.81', color: 'var(--color-blue)' },
   { d: 'M28.81 30.88A14 14 0 0 1 11.19 30.88', color: 'var(--color-orange)' },
   { d: 'M9.12 28.81A14 14 0 0 1 9.12 11.19', color: 'var(--color-pink)' },

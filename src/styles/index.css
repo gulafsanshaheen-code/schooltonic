@@ -83,6 +83,7 @@
 
   /* Aliases: light = 01, base = 06, dark = 10 */
   --color-green: #1b255a;
+  --color-lime: #68e246;
   --color-green-light: #e5fae0;
   --color-green-dark: #1b255a;
   --color-pink: #fc57e5;

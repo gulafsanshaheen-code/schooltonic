@@ -416,7 +416,7 @@
   min-height: 350px;
   padding: 38px 26px;
   border-radius: 20px;
-  background: var(--color-green);
+  background: var(--color-lime);
   color: var(--color-green-dark);
   user-select: none;
   transition: transform 0.3s var(--ease-out-quart);

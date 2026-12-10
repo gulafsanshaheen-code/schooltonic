@@ -19,7 +19,7 @@ const PUD = 'var(--color-purple-dark)';
 const icons: Record<ModuleIconName, ReactElement> = {
   administration: (
     <>
-      <rect x="8" y="8" width="16" height="16" rx="4" fill="#68e246" />
+      <rect x="8" y="8" width="16" height="16" rx="4" fill="var(--color-lime)" />
       <rect x="26" y="8" width="14" height="16" rx="4" fill={B} />
       <rect x="8" y="26" width="16" height="14" rx="4" fill={O} />
       <rect x="26" y="26" width="14" height="14" rx="4" fill={PU} />
