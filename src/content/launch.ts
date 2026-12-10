@@ -7,7 +7,7 @@
 export const launchNav = [
   { label: 'Modules', href: '#modules' },
   { label: 'Plans', href: '#plans' },
-  { label: 'Contact', href: '#demo' },
+  { label: 'Contact', href: '#contact' },
 ];
 
 export const contact = {

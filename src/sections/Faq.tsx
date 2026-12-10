@@ -5,7 +5,7 @@ export function Faq() {
   return (
     <section id="faq" className="faq" aria-labelledby="faq-title">
       <div className="wrap">
-        <h2 id="faq-title" className="heading-md">
+        <h2 id="faq-title" className="heading-md faq__title">
           {faq.title}
         </h2>
         <div className="faq__list">

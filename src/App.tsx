@@ -2,7 +2,6 @@ import { AnnouncementBar } from './layout/AnnouncementBar';
 import { Footer } from './layout/Footer';
 import { Header } from './layout/Header';
 import { BeforeAfter } from './sections/BeforeAfter';
-import { DemoContact } from './sections/DemoContact';
 import { Faq } from './sections/Faq';
 import { Hero } from './sections/Hero';
 import { ModuleGrid } from './sections/ModuleGrid';
@@ -32,7 +31,6 @@ export function App() {
         <UseCases />
         <FreePlan />
         <Faq />
-        <DemoContact />
       </main>
       <Footer />
       <StickyBar />

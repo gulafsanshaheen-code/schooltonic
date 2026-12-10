@@ -38,5 +38,5 @@ export const freePlan = {
     'Inventory',
     'Front Desk',
   ],
-  cta: { label: 'Book A Demo', href: '#demo' },
+  cta: { label: 'Book A Demo', href: '#contact' },
 };

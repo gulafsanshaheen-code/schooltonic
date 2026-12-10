@@ -34,7 +34,7 @@ export const announcement = {
 };
 
 export const headerActions = {
-  demo: { label: 'Book A Demo', href: to('demo') },
+  demo: { label: 'Book A Demo', href: '#contact' },
   signIn: { label: 'Sign in', href: to('sign-in') },
 };
 

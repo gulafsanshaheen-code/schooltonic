@@ -20,7 +20,7 @@ function AppBadge({ href, small, label, icon }: { href: string; small: string; l
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="site-footer">
+    <footer id="contact" className="site-footer">
       <div className="site-footer__inner">
         <div className="site-footer__content">
           <a href="#top" className="site-footer__mark" aria-label={`${brand.name} home`}>
