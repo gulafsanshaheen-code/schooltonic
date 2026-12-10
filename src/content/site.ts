@@ -243,7 +243,7 @@ export const footer = {
     },
   ] satisfies FooterColumn[],
   address: '',
-  email: 'hello@example.com',
+  email: 'contact@schooltonic.com',
   legal: [
     { label: 'AI Notice', href: to('ai-notice') },
     { label: 'Privacy', href: to('privacy') },
